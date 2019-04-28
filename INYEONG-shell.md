@@ -10,8 +10,9 @@
 ![초기화면](https://user-images.githubusercontent.com/42140395/56854081-fb4c2780-696b-11e9-80cd-f07a4e0c023d.png)
 <br>우분투와 최대한 비슷한 UI 디자인을 목표로 설계하였습니다. 프로그램을 실행할 경우 콘솔 화면을 한 번 지운 후 구현한 단일명령의 목록과 기능을 간단히 정리한 Menu가 출력됩니다. "username@hostname" 부분과 "쉘 이름 /현재디렉토리"를 색과 콜론으로 구분하였습니다. 이 때 현재 디렉토리는 $HOME과 경로가 일치하면 "~", 그렇지 않은 경우 디렉토리 명이 너무 길어지는 것을 방지하고자 가장 하위 디렉토리만 출력하도록 구현했고, 이는 Mac 터미널의 영향을 받았습니다.<br><br>
 ![easterEgg](https://user-images.githubusercontent.com/42140395/56854090-161e9c00-696c-11e9-9b61-f5e0757d393e.png)
-<br>Easter Egg 반영 모습입니다. 현재 git에 등록된 코드의 line 88의 주석을 해제할 경우(ubuntu 환경 한정) signal handler가 적용됨을 확인 가능합니다.<br>
- 
+<br>Easter Egg 반영 모습입니다. 현재 git에 등록된 코드의 line 88의 주석을 해제할 경우(ubuntu 환경 한정) signal handler가 적용됨을 확인 가능합니다.<br><br>
+![mac](https://user-images.githubusercontent.com/42140395/56858046-476c8b80-69af-11e9-8d6e-62e85f5815ba.png)
+<br> Mac 환경에서 실행한 모습입니다. line 89의 주석을 해제 할 경우 signal handler가 적용됨 역시 확인 가능합니다.
 <br>
 참고로 출력 글씨색이 흰색일 경우 명령어에 대한 결과, 노란색의 경우 사용자에 대한 시스템 alert(알림, 에러 등 포함)으로 구분지어 가독성을 높혔습니다.
 
