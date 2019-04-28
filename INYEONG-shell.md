@@ -27,4 +27,4 @@
 cat, echo, env, ps, menu(help), pwd 등이 있으며 사용자의 현재 상태를 출력하는 것이 주요 기능입니다. 이 때 echo 명령어의 경우 일반출력과 환경변수 출력으로 구분하였고, 추가적으로 그냥 echo 명령어만 입력하는 경우 "eeeee~c~h~oooooooo~"가 출력되도록 구현하였습니다.
 
 * 기타 명령어<br>
-history, date, grep, cls, exit 등이 있습니다. 이중 history의 경우 최대 10개까지 사용자가 입력한 명령어들을 오래된 순으로 출력하며, circular queue와 유사한 방식의 배열 커서로 기능 구현했습니다. date의 경우 현재 시스템 시간만 확인가능합니다.
+history, date, grep, cls, exit 등이 있습니다. 이 중 history의 경우 최대 10개까지 사용자가 입력한 명령어들을 오래된 순으로 출력하며, circular queue와 유사한 방식의 배열 커서로 기능 구현했습니다. date의 경우 현재 시스템 시간만 확인가능합니다.
